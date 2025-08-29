@@ -9,7 +9,13 @@
 
 
 ## Criterios de exito
--
--
--
--
+1. Automatizar el sistema de credito
+2. Seguridad y confiabilidad
+3. Adaptacion de uso en los distintos tipos de dispositivos
+4. Prestamo 
+
+## Indicador de éxito 
+1. Completando una transaccion totalmente en linea
+2. Implementación de biometría facial, Clave Única y firma digital avalada por la ley
+3. Probando que la web se adapte a los distintos tipos de pantalla, escalando correctamente segun el dispositivo
+4. 
