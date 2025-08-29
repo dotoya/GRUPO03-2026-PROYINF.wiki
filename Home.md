@@ -22,7 +22,7 @@
 <img width="834" height="637" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/d11020d6-4368-4221-aca9-5c886fa9189a" />
 
 ## Modelo de dominio
-<img width="4096" height="3886" alt="diagrama dominio v1 2" src="https://github.com/user-attachments/assets/1f1cb64f-59c1-427c-b463-584aa6f35a29" />
+
 
 
 
