@@ -7,4 +7,9 @@
 - Aumentar la eficiencia operativa de la institución financiera, disminuyendo costos y errores asociados al proceso manual.
 - Posicionar a la institución como un referente en innovación financiera digital.
 
+
 ## Criterios de exito
+-
+-
+-
+-
