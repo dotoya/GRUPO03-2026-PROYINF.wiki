@@ -10,8 +10,6 @@
 
 ## Criterios de exito
 1. Automatizar el sistema de credito
-<img width="4096" height="4128" alt="1070087967294631976-i-1410767688866988132-gc-1241472898171146373-1241472898737373228-978333 00000000" src="https://github.com/user-attachments/assets/2335010d-ec4b-445e-bfc4-78ab61ce0167" />
-
 2. Seguridad y confiabilidad
 3. Adaptacion de uso en los distintos tipos de dispositivos
 
@@ -24,7 +22,8 @@
 <img width="834" height="637" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/d11020d6-4368-4221-aca9-5c886fa9189a" />
 
 ## Modelo de dominio
-<img width="4096" height="4128" alt="Diagrama de dominio v1 0" src="https://github.com/user-attachments/assets/c76979be-673a-4ae1-aa44-f426ad4e2b06" />
+<img width="4096" height="3886" alt="diagrama dominio v1 2" src="https://github.com/user-attachments/assets/1f1cb64f-59c1-427c-b463-584aa6f35a29" />
+
 
 
 
