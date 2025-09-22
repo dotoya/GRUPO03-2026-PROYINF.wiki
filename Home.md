@@ -21,10 +21,12 @@
 ## Actores relevantes
 
 ## Diagrama de contexto
-<img width="834" height="637" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/d11020d6-4368-4221-aca9-5c886fa9189a" />
+<img width="1050" height="713" alt="image" src="https://github.com/user-attachments/assets/fa78795c-35f7-400f-8382-ea2a35913ad3" />
+
 
 ## Modelo de dominio
-<img width="755" height="540" alt="image" src="https://github.com/user-attachments/assets/28e68c11-9123-46ae-961b-5261536b39ce" />
+<img width="1020" height="550" alt="image" src="https://github.com/user-attachments/assets/ca10b6c1-5f9a-4f0d-83b2-3aa4a9586125" />
+
 
 
 
