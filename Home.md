@@ -19,6 +19,13 @@
 3. Probando que la web se adapte a los distintos tipos de pantalla, escalando correctamente segun el dispositivo
 
 ## Actores relevantes
+- Cliente. Solicitante de un crédito.
+- Sistema de identificación. sistema de seguridad para hacer la solicitud al banco. 
+- Sistema de evaluación. sistema ve el historial crediticio del cliente para aceptar o rechazar solicitud.   
+- Firma del contrato. sistema que firma de forma electrónica el contrato del crédito.
+- Sistema de pago. sistema para pagar de diferentes forma la cuota del crédito.
+- Banco. Banco depositara el dinero solicitado si se aprueba la solicitud.
+
 
 ## Diagrama de contexto
 <img width="1050" height="713" alt="image" src="https://github.com/user-attachments/assets/fa78795c-35f7-400f-8382-ea2a35913ad3" />
