@@ -18,6 +18,8 @@
 2. Implementación de biometría facial, Clave Única y firma digital avalada por la ley
 3. Probando que la web se adapte a los distintos tipos de pantalla, escalando correctamente segun el dispositivo
 
+## Actores relevantes
+
 ## Diagrama de contexto
 <img width="834" height="637" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/d11020d6-4368-4221-aca9-5c886fa9189a" />
 
