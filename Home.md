@@ -8,7 +8,7 @@
 - Posicionar a la institución como un referente en innovación financiera digital.
 
 
-## Criterios de exito
+## Criterios de éxito
 1 Automatización del sistema de crédito
 - El sistema debe procesar automáticamente las solicitudes de crédito y entregar un resultado claro (aprobado/rechazado).  
 - La mayoría de las solicitudes deben resolverse sin intervención manual.  
@@ -28,9 +28,11 @@
 - Los administradores deben poder consultar el historial de transacciones y filtrarlo por cliente o fecha.
 
 Indicador de éxito 
-1. Completando una transaccion totalmente en linea
-2. Implementación de biometría facial, Clave Única y firma digital avalada por la ley
-3. Probando que la web se adapte a los distintos tipos de pantalla, escalando correctamente segun el dispositivo
+1. Los usuarios pueden completar todo el proceso de solicitud de crédito completamente en línea.  
+2. La autenticación se realiza mediante Clave Única, biometría facial y firma digital avalada por la ley.  
+3. La plataforma funciona correctamente en computadoras.
+4. El sistema se conecta con portales de pago y consulta antecedentes de manera clara y segura.  
+5. Todas las solicitudes quedan registradas y los administradores pueden consultar el historial de transacciones.
 
 ## Actores relevantes
 - Cliente. Solicitante de un crédito.
