@@ -14,24 +14,20 @@
 - La mayoría de las solicitudes deben resolverse sin intervención manual.  
 
 2 Seguridad y confiabilidad
-- El sistema debe autenticar correctamente a los usuarios utilizando Clave Única o biometría facial.  
+- El sistema debe autenticar correctamente a los usuarios utilizando Clave Única y biometría facial.  
 - Todos los intentos de acceso con credenciales incorrectas deben ser rechazados.  
 - La información del historial de créditos de los clientes debe ser inmutable para usuarios sin permisos administrativos.  
 
-3 Adaptación a distintos dispositivos
-- El sistema debe ser accesible desde navegadores de escritorio y móviles, manteniendo correcta visualización y funcionalidad.  
-- Los usuarios deben poder completar la solicitud de crédito desde cualquier dispositivo sin inconvenientes.  
-
-4 Integración con sistemas externos
+3 Integración con sistemas externos
 - El sistema debe conectarse correctamente con portales de pago como WebPay en pruebas simuladas.  
 - Debe consultar información de antecedentes en Dicom/CCS y mostrar los resultados de manera clara en la solicitud de crédito.  
 - Los certificados de aprobación de crédito deben ser verificables mediante la entidad certificadora eCert Chile.  
 
-5 Registro y trazabilidad
+4 Registro y trazabilidad
 - Cada solicitud de crédito debe registrarse con fecha, hora, cliente y estado final.  
 - Los administradores deben poder consultar el historial de transacciones y filtrarlo por cliente o fecha.
 
-6 Indicador de éxito 
+Indicador de éxito 
 1. Completando una transaccion totalmente en linea
 2. Implementación de biometría facial, Clave Única y firma digital avalada por la ley
 3. Probando que la web se adapte a los distintos tipos de pantalla, escalando correctamente segun el dispositivo
