@@ -55,6 +55,8 @@ Indicador de éxito
 
 <img width="788" height="411" alt="image" src="https://github.com/user-attachments/assets/bf5859db-fe31-4f13-ba48-d0030486ee7d" />
 
+2. SIMULADOR DE CREDITO
+
 
 
 
