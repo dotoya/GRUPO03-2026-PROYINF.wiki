@@ -61,7 +61,8 @@ Indicador de éxito
 
 3.Automatización del crédito
 
-<img width="3600" height="1540" alt="Diagrama en blanco - Página 3 (1)" src="https://github.com/user-attachments/assets/35a2992f-4c98-45d9-b326-0900c602ca21" />
+<img width="824" height="352" alt="image" src="https://github.com/user-attachments/assets/4a3f71fb-3339-48f4-872c-7a983401fb7f" />
+
 
 
 
