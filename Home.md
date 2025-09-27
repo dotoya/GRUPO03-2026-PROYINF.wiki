@@ -57,6 +57,9 @@ Indicador de éxito
 
 2. SIMULADOR DE CREDITO
 
+<img width="1335" height="567" alt="image" src="https://github.com/user-attachments/assets/980af309-88b8-4964-8738-c27ba452d3e1" />
+
+
 
 
 
