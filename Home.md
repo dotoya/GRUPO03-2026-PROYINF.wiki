@@ -53,7 +53,7 @@ Indicador de éxito
 ## Diagramas de secuencia
 1. SEGURIDAD
 
-<img width="782" height="409" alt="image" src="https://github.com/user-attachments/assets/f95717c7-82ca-4bcc-bb00-80426fde2733" />
+<img width="1331" height="691" alt="image" src="https://github.com/user-attachments/assets/91a11634-d303-498b-ae3d-68c4a93798cb" />
 
 2. SIMULADOR DE CREDITO
 
