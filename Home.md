@@ -59,6 +59,11 @@ Indicador de éxito
 
 <img width="1335" height="567" alt="image" src="https://github.com/user-attachments/assets/980af309-88b8-4964-8738-c27ba452d3e1" />
 
+3.Automatización del crédito
+
+<img width="3600" height="1540" alt="Diagrama en blanco - Página 3 (1)" src="https://github.com/user-attachments/assets/35a2992f-4c98-45d9-b326-0900c602ca21" />
+
+
 
 
 
