@@ -52,17 +52,22 @@ Indicador de éxito
 
 
 ## Diagramas de secuencia
-1. SEGURIDAD
+1. Sistema de identificación y seguridad
 
 <img width="999" height="520" alt="image" src="https://github.com/user-attachments/assets/9c7cd3ca-cd9b-4111-add0-73d8dfaebce4" />
 
-2. SIMULADOR DE CREDITO
+2. Simulador de crédito
 
 <img width="818" height="357" alt="image" src="https://github.com/user-attachments/assets/5bb816b5-880c-44c4-9391-6bae814726df" />
 
 3.Automatización del crédito
 
 <img width="824" height="352" alt="image" src="https://github.com/user-attachments/assets/4a3f71fb-3339-48f4-872c-7a983401fb7f" />
+
+4. Sistema de pago
+
+<img width="1420" height="697" alt="image" src="https://github.com/user-attachments/assets/fbbe8190-e202-4d9a-ad19-7e40bd634640" />
+
 
 
 
