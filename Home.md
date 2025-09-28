@@ -53,11 +53,11 @@ Indicador de éxito
 ## Diagramas de secuencia
 1. SEGURIDAD
 
-<img width="1331" height="691" alt="image" src="https://github.com/user-attachments/assets/91a11634-d303-498b-ae3d-68c4a93798cb" />
+<img width="999" height="520" alt="image" src="https://github.com/user-attachments/assets/9c7cd3ca-cd9b-4111-add0-73d8dfaebce4" />
 
 2. SIMULADOR DE CREDITO
 
-<img width="1335" height="567" alt="image" src="https://github.com/user-attachments/assets/980af309-88b8-4964-8738-c27ba452d3e1" />
+<img width="818" height="357" alt="image" src="https://github.com/user-attachments/assets/5bb816b5-880c-44c4-9391-6bae814726df" />
 
 3.Automatización del crédito
 
