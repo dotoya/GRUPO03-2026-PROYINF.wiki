@@ -48,7 +48,8 @@ Indicador de éxito
 
 
 ## Modelo de dominio
-<img width="1046" height="545" alt="image" src="https://github.com/user-attachments/assets/546ac782-546d-4189-8dff-1ff6e6f64426" />
+<img width="993" height="479" alt="image" src="https://github.com/user-attachments/assets/ac90786a-76c8-4c7b-a532-cd394dc679e6" />
+
 
 
 ## Diagramas de secuencia
