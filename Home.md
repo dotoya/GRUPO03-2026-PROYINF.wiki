@@ -59,7 +59,7 @@ Indicador de éxito
 
 2. Simulador de crédito
 
-<img width="818" height="357" alt="image" src="https://github.com/user-attachments/assets/5bb816b5-880c-44c4-9391-6bae814726df" />
+<img width="979" height="542" alt="image" src="https://github.com/user-attachments/assets/7eea8a09-26a4-4145-b2e7-3260722fa7f8" />
 
 3.Automatización del crédito
 
