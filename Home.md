@@ -67,7 +67,8 @@ Indicador de éxito
 
 4. Sistema de pago
 
-<img width="1066" height="559" alt="image" src="https://github.com/user-attachments/assets/f5f05b78-35d1-4060-86af-4c8c62366fd1" />
+<img width="1431" height="764" alt="image" src="https://github.com/user-attachments/assets/d7d14c2f-738a-4e9b-a6ed-9a98fc858113" />
+
 
 
 
