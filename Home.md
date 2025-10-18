@@ -55,7 +55,8 @@ Indicador de éxito
 ## Diagramas de secuencia
 1. Sistema de identificación y seguridad
 
-<img width="999" height="520" alt="image" src="https://github.com/user-attachments/assets/9c7cd3ca-cd9b-4111-add0-73d8dfaebce4" />
+<img width="1092" height="771" alt="image" src="https://github.com/user-attachments/assets/f024ab82-63cb-40f0-a905-bb08c8b0f4e0" />
+
 
 2. Simulador de crédito
 
