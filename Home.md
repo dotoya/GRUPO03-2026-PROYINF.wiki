@@ -63,7 +63,8 @@ Indicador de éxito
 
 3.Automatización del crédito
 
-<img width="824" height="352" alt="image" src="https://github.com/user-attachments/assets/4a3f71fb-3339-48f4-872c-7a983401fb7f" />
+<img width="1392" height="618" alt="image" src="https://github.com/user-attachments/assets/9eb51d65-da4c-456b-832a-706eb124a9ff" />
+
 
 4. Sistema de pago
 
