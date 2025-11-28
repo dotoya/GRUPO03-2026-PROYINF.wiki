@@ -297,19 +297,14 @@ Recibe dos imágenes: la del carnet (`fotoCarnet`) y una selfie (`fotoSelfie`). 
 - Revisar los límites y costos del servicio Azure Face y Form Recognizer al activar las APIs.
 
 --- 
+# Resultado Final
 
+### Logrado
+- **H1 Simulador de Crédito:** Se implementó exitosamente una historia de usuario que permite simular un crédito. El sistema utiliza un algoritmo de *scoring* simplificado para calcular las condiciones del préstamo en tiempo real.
+- **H2 Sistema de Seguridad y Verificación:** Se integró un flujo de validación de identidad. Al enviar la solicitud, el sistema solicita una fotografía del carnet de identidad para validar los datos. (Nota: La validación biométrica facial se encuentra en espera de la aprobación de permisos en Azure para su integración total).
+- **H3 Optimización de Datos (UX):** Se mejoró la experiencia de usuario mediante la persistencia de datos de sesión. El sistema precarga automáticamente la información conocida (nombre, email, etc.), evitando que el cliente tenga que reingresar datos redundantes.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Pendientes
+- **H4 Sistema de Pago:** El módulo de transacciones y desembolso no fue implementado en esta etapa, ya que está planificado para la fase final del desarrollo.
+- **H5 Automatización del Análisis de Riesgo:** Aunque la automatización total está pendiente, se logró implementar una vista que muestra los datos extraídos del cliente y el estado final de la solicitud (aceptado o rechazado) basado en dicha información.
+- **H6 Refinamiento de Interfaz (Frontend):** Se desarrolló una interfaz gráfica funcional y operativa para el proyecto. Las mejoras estéticas y de diseño visual avanzado quedaron pospuestas para futuras iteraciones.
