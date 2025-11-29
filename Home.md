@@ -309,10 +309,10 @@ Recibe dos imágenes: la del carnet (`fotoCarnet`) y una selfie (`fotoSelfie`). 
 - **H5 Automatización del Análisis de Riesgo:** Aunque la automatización total está pendiente, se logró implementar una vista que muestra los datos extraídos del cliente y el estado final de la solicitud (aceptado o rechazado) basado en dicha información.
 - **H6 Refinamiento de Interfaz (Frontend):** Se desarrolló una interfaz gráfica funcional y operativa para el proyecto. Las mejoras estéticas y de diseño visual avanzado quedaron pospuestas para futuras iteraciones.
 
-### ¿Se lograron cumplir los objetivos?
+### ¿Se lograron cumplir los objetivos planteados inicialmente?
 
-- No se logro completar el primer objetivo en su completitud, dado que se trabajo 
-- No se logro completar el segundo objetivo en su completitud
-- si se pudo completar el tercer objetivo
-- si se logro el objetivo
-- no se logro?
+- Se logro completar el primer objetivo en su completitud 
+- se logro completar el segundo objetivo en su completitud
+- si se pudo completar el tercer objetivo en su completitud
+- si se pudo completar el cuarto objetivo en su completitud
+- no se puede saber, dado que se tendría que supervisar como evoluciona el banco con las nuevas herramientas dadas y como estas evolucionan
