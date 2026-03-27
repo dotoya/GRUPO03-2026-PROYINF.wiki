@@ -16,4 +16,13 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 ## Autoevaluación de Alphas basada en SEMAT
 > [SEMAT GRUPO 03.pdf](https://github.com/user-attachments/files/26315902/SEMAT.GRUPO.03.pdf)
 
+## Selección de Alphas prioritarias
+> Las 3 Alphas que elegimos y sus medidas concretas son:
 
+- Requirements: Implementar una sesión de priorización utilizando la metodología MoSCoW (Must have, Should have, Could have, Won't have) sobre el backlog actual en GitHub.Documentar y explicar los escenarios clave de uso en el Readme o en la Wiki del proyecto para asegurar que todo el equipo entienda qué se debe entregar y por qué.
+
+- Team: Realizar una reunión de "limpieza técnica" para identificar específicamente esos "errores pasados" y asignar tareas de refactorización o corrección antes de avanzar con nuevas funcionalidades.Establecer un mecanismo de revisión de pares (Pull Requests) más estricto para asegurar que estos problemas no se repitan y que la misión pueda concluir exitosamente.
+
+- Opportunity: Realizar un análisis de riesgos detallado para identificar qué impedimentos técnicos podrían frenar el cumplimiento de los requisitos faltantes.
+
+Actualizar el esquema de la solución (arquitectura y funcionalidades) para asegurar que el desarrollo restante sea posible dentro de las restricciones de tiempo del semestre.
