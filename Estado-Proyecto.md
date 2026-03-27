@@ -23,6 +23,4 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 
 - Team: Realizar una reunión de "limpieza técnica" para identificar específicamente esos "errores pasados" y asignar tareas de refactorización o corrección antes de avanzar con nuevas funcionalidades.Establecer un mecanismo de revisión de pares (Pull Requests) más estricto para asegurar que estos problemas no se repitan y que la misión pueda concluir exitosamente.
 
-- Opportunity: Realizar un análisis de riesgos detallado para identificar qué impedimentos técnicos podrían frenar el cumplimiento de los requisitos faltantes.
-
-Actualizar el esquema de la solución (arquitectura y funcionalidades) para asegurar que el desarrollo restante sea posible dentro de las restricciones de tiempo del semestre.
+- Opportunity: Realizar un análisis de riesgos detallado para identificar qué impedimentos técnicos podrían frenar el cumplimiento de los requisitos faltantes. Actualizar el esquema de la solución (arquitectura y funcionalidades) para asegurar que el desarrollo restante sea posible dentro de las restricciones de tiempo del semestre.
