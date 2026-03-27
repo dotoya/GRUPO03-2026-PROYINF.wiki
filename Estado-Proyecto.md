@@ -13,6 +13,7 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 | RF6 | Como usuario del banco, quiero revisar mis préstamos a pagar con fecha y monto incluido para planificar cuánto dinero debo pagar a lo largo del plazo |  No implementado | Historia de usuario en el backlog | Funcionalidad no desarrollada durante el semestre |
 | RF7 | Como cliente del banco, quiero que la solicitud de crédito sea lo más simple y directa posible para poder pedir el crédito sin mayores complicaciones y de forma rápida |  Implementado | Módulo implementado en el código | El sistema inicia la solicitud automáticamente y reutiliza datos ya existentes del usuario |
 
-## Autoevaluación basada en SEMAT
+## Autoevaluación de Alphas basada en SEMAT
 > [SEMAT GRUPO 03.pdf](https://github.com/user-attachments/files/26315902/SEMAT.GRUPO.03.pdf)
+
 
