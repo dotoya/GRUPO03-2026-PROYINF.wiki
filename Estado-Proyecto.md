@@ -25,11 +25,16 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 
 - Opportunity: crear nuevas funcionalidades y/o desarrollar/profundizar en distintas características del proyecto, para poder entregar una iniciativa de acuerdo a las características indicadas por el cliente y los hitos.
 
-## Cumplimiento de los obejtivos definidos
-> Primero un repaso de los objetivos anteriores planteados en el proyecto:
-### Objetivos del proyecto
+## Cumplimiento de los objetivos definidos
 - Diseñar e implementar un sistema digital de préstamos de consumo, accesible desde la web, para computadores y celulares
+> Se cumplió de manera parcial. El sistema fue efectivamente desarrollado y accesible vía web, cumpliendo con la funcionalidad principal. Sin embargo, existen aspectos mejorables en la interfaz visual y experiencia de usuario, lo que indica que la implementación no fue completamente pulida.
 - Automatizar y simplificar el proceso de solicitud de crédito, reduciendo el tiempo de aprobación de 1 semana a menos de 24 horas.
+> Se cumplió en gran medida. El proyecto logró automatizar el proceso, eliminando varias tareas manuales.
 - Ampliar la cobertura del servicio para llegar a un público más amplio, mejorando la experiencia del cliente.
+> Se cumplió parcialmente. El acceso digital permite llegar a más usuarios, pero la experiencia del cliente aún tiene margen de mejora, especialmente en el aspecto visual y en funcionalidades no completadas (historias de usuario pendientes).
 - Aumentar la eficiencia operativa de la institución financiera, disminuyendo costos y errores asociados al proceso manual.
+> Se cumplió. La automatización del sistema contribuye directamente a reducir errores humanos y tareas manuales, lo que mejora la eficiencia
 - Posicionar a la institución como un referente en innovación financiera digital.
+> Se cumplió parcialmente. El proyecto representa un avance hacia la digitalización e innovación, pero debido a limitaciones en el desarrollo, aún no alcanza un nivel competitivo en el mercado
+
+
