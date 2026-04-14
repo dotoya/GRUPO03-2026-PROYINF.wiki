@@ -24,3 +24,5 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 - Team: Realizar una reunión de "limpieza técnica" para identificar específicamente esos "errores pasados" y asignar tareas de corrección antes de avanzar con nuevas funcionalidades. Establecer un mecanismo de revisión de pares para asegurar que estos problemas no se repitan y que el proyecto pueda avanzar de manera correcta.
 
 - Opportunity: crear nuevas funcionalidades y/o desarrollar/profundizar en distintas características del proyecto, para poder entregar una iniciativa de acuerdo a las características indicadas por el cliente y los hitos.
+
+## Cumplimiento de los obejtivos definidos
