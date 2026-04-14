@@ -26,3 +26,10 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 - Opportunity: crear nuevas funcionalidades y/o desarrollar/profundizar en distintas características del proyecto, para poder entregar una iniciativa de acuerdo a las características indicadas por el cliente y los hitos.
 
 ## Cumplimiento de los obejtivos definidos
+> Primero un repaso de los objetivos anteriores planteados en el proyecto:
+### Objetivos del proyecto
+- Diseñar e implementar un sistema digital de préstamos de consumo, accesible desde la web, para computadores y celulares
+- Automatizar y simplificar el proceso de solicitud de crédito, reduciendo el tiempo de aprobación de 1 semana a menos de 24 horas.
+- Ampliar la cobertura del servicio para llegar a un público más amplio, mejorando la experiencia del cliente.
+- Aumentar la eficiencia operativa de la institución financiera, disminuyendo costos y errores asociados al proceso manual.
+- Posicionar a la institución como un referente en innovación financiera digital.
