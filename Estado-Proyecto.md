@@ -37,4 +37,6 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 - Posicionar a la institución como un referente en innovación financiera digital.
 > Se cumplió parcialmente. El proyecto representa un avance hacia la digitalización e innovación, pero debido a limitaciones en el desarrollo, aún no alcanza un nivel competitivo en el mercado
 
+## Tablero de alcance de sistemas de información
+> [Link al tablero](https://tablero-digital.dcc.uchile.cl/board/165)
 
