@@ -53,7 +53,8 @@ Indicador de éxito
 
 
 ## Diagrama de contexto
-<img width="1050" height="713" alt="image" src="https://github.com/user-attachments/assets/fa78795c-35f7-400f-8382-ea2a35913ad3" />
+<img width="1200" height="796" alt="imagen diagram1" src="https://github.com/user-attachments/assets/514376af-6336-44b4-b6d3-ec464d37b050" />
+
 
 
 ## Modelo de dominio
