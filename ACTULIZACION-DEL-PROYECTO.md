@@ -1,4 +1,3 @@
-## Actualización de Modelos y Criterios de Éxito
 
 Con la incorporación de nuevas funcionalidades al sistema, se realizaron actualizaciones en distintos componentes del proyecto para mantener coherencia entre el diseño y la implementación.
 
