@@ -37,6 +37,15 @@ La siguiente tabla presenta el estado de las historias de usuario al momento de 
 - Posicionar a la institución como un referente en innovación financiera digital.
 > Se cumplió parcialmente. El proyecto representa un avance hacia la digitalización e innovación, pero debido a limitaciones en el desarrollo, aún no alcanza un nivel competitivo en el mercado
 
+## Escala Story Points
+> la escala que se va utilizar para definir la prioridad de la tareas va a ser una del 1 al 8 donde se definen tal que:
+- 1 punto: impacto mínimo, mejora cosmética o interna
+- 2 puntos: mejora menor, no afecta funcionalidad crítica
+- 3 puntos: funcionalidad útil pero no esencial
+- 5 puntos: importante para el flujo principal del sistema
+- 8 puntos: crítica para el negocio o bloqueante (sin esto, el sistema pierde valor clave)
+
 ## Tablero de alcance de sistemas de información
 > [Link al tablero](https://tablero-digital.dcc.uchile.cl/board/165)
+
 
