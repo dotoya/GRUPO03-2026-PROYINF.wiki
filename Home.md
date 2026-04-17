@@ -32,6 +32,10 @@
 - Cada solicitud de crédito debe registrarse con fecha, hora, cliente y estado final.  
 - Los administradores deben poder consultar el historial de transacciones y filtrarlo por cliente o fecha.
 
+5 Personalización y certeza
+- Generación de **recomendaciones personalizadas** de monto y número de cuotas.
+- Entrega de una **mayor certeza en la probabilidad de aprobación del crédito**, permitiendo al usuario tomar decisiones informadas antes de realizar la solicitud.
+
 Indicador de éxito 
 1. Los usuarios pueden completar todo el proceso de solicitud de crédito completamente en línea.  
 2. La autenticación se realiza mediante Clave Única, biometría facial y firma digital avalada por la ley.  
