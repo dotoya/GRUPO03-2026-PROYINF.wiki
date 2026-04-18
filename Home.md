@@ -58,7 +58,7 @@ Indicador de éxito
 
 
 ## Modelo de dominio
-<img width="993" height="479" alt="image" src="https://github.com/user-attachments/assets/ac90786a-76c8-4c7b-a532-cd394dc679e6" />
+<img width="1486" height="749" alt="image" src="https://github.com/user-attachments/assets/62448a84-c5df-48b4-9916-07c9698e4f01" />
 
 
 
@@ -70,7 +70,7 @@ Indicador de éxito
 
 2. Simulador de crédito
 
-<img width="979" height="542" alt="image" src="https://github.com/user-attachments/assets/7eea8a09-26a4-4145-b2e7-3260722fa7f8" />
+<img width="1287" height="760" alt="image" src="https://github.com/user-attachments/assets/82ebe3df-963a-492d-8dc1-e9c2871b9b80" />
 
 3.Automatización del crédito
 
