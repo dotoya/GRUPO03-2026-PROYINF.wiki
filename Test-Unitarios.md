@@ -144,4 +144,3 @@ Los principales problemas detectados fueron:
 - Problemas de enrutamiento en el módulo de captura de documentos.
 - Endpoint `/api/verify` no disponible en el entorno de pruebas.
 
-Todos estos hallazgos serán registrados como **Issues** para su posterior corrección y seguimiento dentro de la plataforma de desarrollo.
