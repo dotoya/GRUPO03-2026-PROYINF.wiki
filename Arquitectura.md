@@ -16,4 +16,9 @@ Para contextualizar nuestra arquitectura consta de:
 
 ## Contexto del concern
 
+Es necesario el 
+---
+
+## 
+
 ---
