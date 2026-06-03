@@ -1,4 +1,4 @@
-.# Evaluación de Arquitectura - Hito 4
+# Evaluación de Arquitectura - Hito 4
 
 En esta sección se documenta las decisiones de la arquitectura.  
 Para contextualizar nuestra arquitectura consta de:
