@@ -14,3 +14,6 @@ Para contextualizar nuestra arquitectura consta de:
 
 # Concern 1: Seguridad en la Verificación de Identidad
 
+## Contexto del concern
+
+---
