@@ -19,4 +19,11 @@ Para contextualizar nuestra arquitectura consta de:
 El problema en la arquitectura actual es que el sistema utiliza JSON Web Tokens (JWT) para la seguridad, sin embargo, los tokens tienen un tiempo de expiración por seguridad, por lo que si un usuario se demora rellenando el formulario o subiendo sus fotos, el token puede expirar durante el proceso, esto en la arquitectura inicial, esto provocaría un error de "No autorizado" (401) del backend, haciendo que el usuario pierda todo su progreso y la simulación quede incompleta.
 
 ---
-## 
+## Motivo del cambio
+
+el cambio fue hecho para mejorar la usabilidad y seguridad, ya que el frontend ahora debe ser capaz de detectar proactivamente si el token JWT expiró e informar al usuario de manera amigable y, idealmente, permitirle reautenticarse sin perder los datos que ya había cargado en la memoria del cliente (React).
+
+---
+
+# Tolerancia a Fallos en Servicios Externos de Azure
+
