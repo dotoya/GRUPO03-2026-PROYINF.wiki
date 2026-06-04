@@ -35,3 +35,14 @@ El problema en la arquitectura actual es que el backend está acoplado directame
 ## Motivo del cambio
 
 El cambio fue hecho para mejorar la disponibilidad y confiabilidad, dado que los nuevos criterios exigen que el backend implemente timeouts, ademas si Azure no responde en un tiempo razonable, el sistema corta la conexión de manera segura, no se congela y le entrega un mensaje claro al usuario indicando que el servicio externo no está disponible, en lugar de romper la aplicación entera.
+
+---
+# Cambio 3: Validación de Archivos y Mitigación de Baja Confianza en OCR
+## Contexto del problema
+
+El problema en la arquitectura actual, es que falta de validación en la frontera, dado que si el usuario sube un archivo corrupto, un PDF gigante o un formato de imagen no soportado, el backend lo procesa con multer y se lo envía a Azure, gastando cómputo, ancho de banda y dinero innecesariamente antes de recibir un error de la IA, tambien hay infalibilidad de la IA, es decir el sistema asumía que lo que extraía Azure Form Recognizer era 100% correcto, en la realidad, si una identificación está borrosa, la IA devuelve los datos con un "índice de confianza bajo".
+
+---
+## Motivo del cambio
+
+El cambio fue hecho para mejorar la eficiencia y seguridad, es decir Validar el tamaño y extensión del archivo directamente en el cliente antes de realizar el flujo de red hacia el Backend y Azure, tambien fue hecho para mejorar la Modificabilidad y Robustez, es decir al recibir la respuesta de Azure, la arquitectura ya no es rígida, por lo que si el backend detecta que la confianza del OCR es baja, el sistema habilita una interfaz en el Frontend para que el usuario pueda corregir manualmente los datos que la IA leyó mal (por ejemplo, una letra mal traducida de su nombre), garantizando que los datos que finalmente se guarden en PostgreSQL sean correctos.
