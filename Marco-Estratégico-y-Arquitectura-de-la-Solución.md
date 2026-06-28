@@ -1,3 +1,5 @@
+# Objetivos y criterios de éxito
+
 ## Objetivos del proyecto
 - Diseñar e implementar un sistema digital de préstamos de consumo, accesible desde la web, para computadores y celulares
 - Automatizar y simplificar el proceso de solicitud de crédito, reduciendo el tiempo de aprobación de 1 semana a menos de 24 horas.
