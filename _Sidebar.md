@@ -7,4 +7,4 @@
 [Marco Estratégico y Arquitectura de la Información](Marco-Estratégico-y-Arquitectura-de-la-Información)
 [Modelo de Datos e Integración de Servicios](Modelo-de-Datos-e-Integración-de-Servicios)
 [Test Unitarios](Test-Unitarios)
-[Evaluación de Resultados, Backlog y Retrospectiva Grupal ](Evaluación-de-Resultados,-Backlog-y-Retrospectiva Grupal)
+[Evaluación de Resultados, Backlog y Retrospectiva Grupal](Evaluación-de-Resultados,-Backlog-y-Retrospectiva Grupal)
