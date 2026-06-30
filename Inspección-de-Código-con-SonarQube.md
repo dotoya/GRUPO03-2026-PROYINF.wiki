@@ -1,5 +1,5 @@
 ## Configuración de SonarQube
-
+El repositorio escanea automáticamente el proyecto y desde ahí trabajamos las issues que nos otorga, las cuales al terminar de trabajar en las issues correspondientes estas cambian automáticamente a solucionada 
 ---
 
 ## Resultados de la Inspección Inicial
