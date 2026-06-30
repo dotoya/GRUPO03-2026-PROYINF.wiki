@@ -24,34 +24,28 @@ El repositorio escanea automáticamente el proyecto y desde ahí trabajamos las 
 
 ### **Issue #1: Hardcoded Secrets (Secretos expuestos en código fuente)**
 **Recomendaciones Otorgadas:**
-Revoke the secret
+Revocar el secreto (Revoke the secret)
+Revoque cualquier secreto filtrado y elimínelo del código fuente de la aplicación.
+Antes de revocar el secreto, asegúrese de que ninguna otra aplicación o proceso lo esté utilizando. Otros usos del secreto también se verán afectados cuando este sea revocado.
 
-Revoke any leaked secrets and remove them from the application source code.
+Analizar el uso reciente del secreto (Analyze recent secret use)
+Cuando estén disponibles, analice los registros (logs) de autenticación para identificar cualquier uso no intencionado o malicioso del secreto desde su fecha de exposición. Hacer esto permitirá determinar si un atacante se aprovechó del secreto filtrado y hasta qué punto.
+Esta operación debe formar parte de un proceso global de respuesta a incidentes.
 
-Before revoking the secret, ensure that no other applications or processes are using it. Other usages of the secret will also be impacted when the secret is revoked.
+Usar una bóveda de secretos (Use a secret vault)
+Se debe utilizar una bóveda de secretos para generar y almacenar el nuevo secreto. Esto garantizará la seguridad del secreto y evitará cualquier otra exposición inesperada.
+Dependiendo de la plataforma de desarrollo y del tipo de secreto filtrado, actualmente existen múltiples soluciones disponibles.
 
-Analyze recent secret use
-
-When available, analyze authentication logs to identify any unintended or malicious use of the secret since its disclosure date. Doing this will allow determining if an attacker took advantage of the leaked secret and to what extent.
-
-This operation should be part of a global incident response process.
-
-Use a secret vault
-
-A secret vault should be used to generate and store the new secret. This will ensure the secret’s security and prevent any further unexpected disclosure.
-
-Depending on the development platform and the leaked secret type, multiple solutions are currently available.
-
-The following code example is noncompliant because it uses a hardcoded secret value.
-Noncompliant code example
+El siguiente ejemplo de código no cumple con la norma (es vulnerable) porque utiliza un valor secreto hardcodeado.
+Ejemplo de código no conforme (Noncompliant code example)
 
 const express = require('express');
 const cookieParser = require('cookie-parser');
 
 const app = express();
-app.use(cookieParser('s3cr37')); // Noncompliant
+app.use(cookieParser('s3cr37')); // No conforme (Noncompliant)
 
-Compliant solution
+Solución conforme / segura (Compliant solution)
 
 const express = require('express');
 const cookieParser = require('cookie-parser');
@@ -60,11 +54,9 @@ const app = express();
 const cookieSecret = process.env.SECRET;
 app.use(cookieParser(cookieSecret));
 
-How does this work?
-
-While the noncompliant code example contains a hard-coded password, the compliant solution retrieves the secret’s value from its environment. This allows to have an environment-dependent secret value and avoids storing the password in the source code itself.
-
-Depending on the application and its underlying infrastructure, how the secret gets added to the environment might change
+¿Cómo funciona esto? (How does this work?)
+Mientras que el ejemplo de código no conforme contiene una contraseña hardcodeada, la solución conforme recupera el valor del secreto desde su entorno. Esto permite tener un valor de secreto dependiente del entorno y evita almacenar la contraseña en el propio código fuente.
+Dependiendo de la aplicación y de su infraestructura subyacente, la forma en que el secreto se añade al entorno podría cambiar.
 
 **Como se decidio abordar:**
 A base de uso de process.env + validación al inicio del servidor.
@@ -74,22 +66,22 @@ Se encuentra corregida la issue (No aplica en controller principal)
 
 ### **Issue #2: Vulnerabilidad en Configuración Docker (Uso de COPY generalizado)**
 **Recomendaciones Otorgadas:**
-Noncompliant code example
+Ejemplo de código no conforme (Noncompliant code example)
 
-Copying the complete context directory:
+Copiar el directorio de contexto completo:
 
 FROM ubuntu:22.04
-COPY . .  # Noncompliant
+COPY . .  # No conforme (Noncompliant)
 CMD /run.sh
 
-Copying multiple files using glob patterns:
+Copiar múltiples archivos usando patrones glob (comodines):
 
 FROM ubuntu:22.04
-COPY ./example* /  # Noncompliant
+COPY ./example* /  # No conforme (Noncompliant)
 COPY ./run.sh /
 CMD /run.sh
 
-Compliant solution
+Solución conforme / segura (Compliant solution)
 
 FROM ubuntu:22.04
 COPY ./example1 /example1
